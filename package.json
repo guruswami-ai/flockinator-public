@@ -6,6 +6,6 @@
     "test:browser": "node validation/run-browsers.mjs"
   },
   "devDependencies": {
-    "playwright": "1.65.1"
+    "playwright": "1.65.2"
   }
 }
